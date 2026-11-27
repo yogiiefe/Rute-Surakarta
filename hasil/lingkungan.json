@@ -1,0 +1,12 @@
+{
+"utc":"2026-11-27T18:24:21.088695400Z",
+"java":"27.0.1.1+4-22",
+"vm":"Java HotSpot(TM) 64-Bit Server VM",
+"platform":"Windows 10 10.0 amd64",
+"prosesor":"Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+"sha256_surakarta.osm.gz":"f0c0eba4574629eb55efd5e9998d82e026bc324a335a8488e03b281dac3009da",
+"sha256_model.properties":"fecd59a1dfc21760ec0415b996efcda5277c538c6b27045a05b59c1f19df3412",
+"sha256_kasus.tsv":"862838fa34529ecd40611f1dc4e060e903a53b135dd8f8326fc6aac7477046a8",
+"sha256_lokasi.tsv":"df054b993ea16461774ab78b9a0fe4563afa21abe39f554aa5baed2ac18dd389",
+"simpul":2435,"busur":4786,"pemanasan":5,"ulangan":15
+}
